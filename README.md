@@ -60,7 +60,7 @@ Deux spécifications
 <details>
 <summary>Inégalités sociales fortes : la réussite scolaire reste fortement corrélée au milieu social (inégalité des chances)</summary>
 
-![graph](images/redoublement_csp)
+![graph](images/redoublement_csp.png)
 
   * Concentration de la réussite dans les milieux favorisés.
   * Système scolaire tend à reproduire les inégalités sociales en valorisant l’héritage culturel des catégories sociales favorisées
@@ -68,12 +68,26 @@ Deux spécifications
 
 </details>
 
+<details>
+<summary>Structure familiale : plus de redoublements dans les familles monoparentales </summary>
 
-*	Structure familiale : plus de redoublements dans les familles monoparentales 
-*	Fratrie : effet positif du nombre de frères et sœurs sur le redoublement 
+![graph](images/redoublement_type_men.png)
+
+</details>
+
+*	Fratrie : effet positif du nombre de frères et sœurs sur le redoublement
+  
+ <details>
+   
+<summary>Niveau d’exigence genrée: Les filles font l'objet d'ambitions et d'un contrôle parental plus élevés</summary>
+
+![graph](images/ambitions_genre.png)
+
+*	Ce cadre educatif plus exigeant semble protéger les filles du risques de redoublement multiple.
 *	Genre : les garçons présentent un risque plus élevé d’échec scolaire.
-  *	Niveau d’exigence genrée: Les filles font l'objet d'ambitions et d'un contrôle parental plus élevés.
-  *	Ce cadre educatif plus exigeant semble protéger les filles du risques de redoublement multiple.
+
+</details>   
+  
 
 ### Pouvoir explicatif du modèle
 
