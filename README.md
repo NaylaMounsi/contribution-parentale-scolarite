@@ -75,4 +75,4 @@ Les régressions présentent un pouvoir explicatif satisfaisant :
 *	**Modèle complet** : R² ajusté = 0,31 
 
 ## Code
-[script_contribution_parentale_scolarite.do](do-files/script_contribution_parentale_scolarite.do)
+[script_contribution_parentale_scolarite.do](./script_contribution_parentale_scolarite.do)
