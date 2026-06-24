@@ -74,4 +74,5 @@ Les régressions présentent un pouvoir explicatif satisfaisant :
 *	**Modèle famille nucléaire** : R² ajusté = 0,32 
 *	**Modèle complet** : R² ajusté = 0,31 
 
-## Code 
+## Code
+[script_contribution_parentale_scolarite.do](do-files/script_contribution_parentale_scolarite.do)
