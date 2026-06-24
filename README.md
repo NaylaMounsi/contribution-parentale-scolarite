@@ -57,9 +57,17 @@ Deux spécifications
 
 ## Résultats principaux
 
-* Inégalités sociales fortes : la réussite scolaire reste fortement corrélée au milieu social (inégalité des chances)
+<details>
+<summary>Inégalités sociales fortes : la réussite scolaire reste fortement corrélée au milieu social (inégalité des chances)</summary>
+
+![graph](images/redoublement_csp)
+
   * Concentration de la réussite dans les milieux favorisés.
   * Système scolaire tend à reproduire les inégalités sociales en valorisant l’héritage culturel des catégories sociales favorisées
+
+
+</details>
+
 
 *	Structure familiale : plus de redoublements dans les familles monoparentales 
 *	Fratrie : effet positif du nombre de frères et sœurs sur le redoublement 
