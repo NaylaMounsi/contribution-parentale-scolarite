@@ -55,7 +55,7 @@ Deux spécifications
 * structure familiale
 *	Indicateurs d'investissement éducatif parental
 
-## Résultats principaux
+##  Principaux résultats
 
 <details>
 <summary>Inégalités sociales fortes : la réussite scolaire reste fortement corrélée au milieu social (inégalité des chances)</summary>
