@@ -4,12 +4,12 @@
 
 ## Contexte de l'étude
 
-Les parents, premiers responsables de la construction de l’individu, jouent un rôle central, à l’origine d’une dotation inégale qui façonnent les chances de réussite de leur enfant. Les trajectoires des élèves relèvent d'un produit entre des caracteristiques individuelles et un bagage éducatif inégal qui remet en cause une reussite imputable à la simple notion de "talent". 
+Les parents, premiers acteurs de la construction de l’individu, jouent un rôle central dans la transmission d’un capital éducatif inégale qui façonne les chances de réussite de leurs enfants. Les trajectoires des élèves relèvent d'un produit entre des caractéristiques individuelles et un bagage éducatif inégal qui remet en cause une réussite imputable à la simple notion de "talent". 
 
 
 Cette étude vise à :
 
-* apprécier les effets directs et indirectes du rôle des parents sur les performances scolaires
+* apprécier les effets directs et indirects du rôle des parents sur les performances scolaires
 * quantifier l’influence plurielle de la contribution parentale
 * identifier les mécanismes de transfert entre inégalités sociales et scolaires.
   
@@ -19,7 +19,7 @@ Cette étude vise à :
 ### Source de données et échantillon
 *	**Source** : Enquête Éducation et Famille (INSEE, 2003) – EPCV 
 *	**Échantillon initial** : 4 114 ménages 
-*	**Échantillon final** : 2 650 ménages ( après exclusion des enfants en maternelle et des étudiants de l’enseignement supérieur).
+*	**Échantillon final** : 2 650 ménages (après exclusion des enfants en maternelle et des étudiants de l’enseignement supérieur).
 
 
 **Sous-groupes (périodes de forte influence éducative parentale)**:
@@ -40,8 +40,8 @@ Cette étude vise à :
   
 Deux spécifications
 
-*	**Modèle 1 - famille nucléaires (1 852 ménages)** : comparaison des contributions éducatives (père et mère).
-*	**Modèle 2 - Echantillon complet (2650 ménages)** : tout type de structures familiales
+*	**Modèle 1 - famille nucléaire (1 852 ménages)** : comparaison des contributions éducatives (père et mère).
+*	**Modèle 2 - Échantillon complet (2650 ménages)** : tout type de structures familiales
 
 **Variable dépendante** 
 
@@ -75,7 +75,7 @@ Deux spécifications
 
 </details>
 
-*	Fratrie : effet positif du nombre de frères et sœurs sur le redoublement
+*	Fratrie : augmentation du nombre de redoublement avec le nombre de frères et sœurs.
   
  <details>
    
