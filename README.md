@@ -98,3 +98,6 @@ Les régressions présentent un pouvoir explicatif satisfaisant :
 
 ## Code
 [script_contribution_parentale_scolarite.do](./script_contribution_parentale_scolarite.do)
+
+## Rapport écrit 
+**[Lire ou télécharger le rapport complet (PDF)](./Rapport_d'analyse__education_parentale_trajectoires_scolaires_N.Mounsi.pdf)**
